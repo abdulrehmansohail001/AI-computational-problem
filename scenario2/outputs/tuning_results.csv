@@ -1,0 +1,14 @@
+model,hyper-parameters,val F1,val accuracy,train time (s)
+Logistic Regression,C=0.01,0.8563,0.8778,0.3846
+Logistic Regression,C=0.1,0.8562,0.8776,0.2671
+Logistic Regression,C=1,0.8562,0.8776,0.2572
+Logistic Regression,C=10,0.8562,0.8776,0.2604
+Random Forest,"trees=100, depth=10",0.94,0.9482,2.796
+Random Forest,"trees=100, depth=20",0.9575,0.9636,3.5068
+Random Forest,"trees=200, depth=None",0.9577,0.9638,6.7987
+Random Forest,"trees=100, depth=10",0.94,0.9482,2.5955
+Random Forest,"trees=100, depth=20",0.9575,0.9636,2.7866
+Random Forest,"trees=200, depth=None",0.9577,0.9638,6.1028
+MLP (PyTorch),"hidden=(64, 32), dropout=0.2, lr=0.001",0.955,0.9616,23.1573
+MLP (PyTorch),"hidden=(128, 64), dropout=0.3, lr=0.001",0.9559,0.9623,33.1697
+MLP (PyTorch),"hidden=(128, 64, 32), dropout=0.3, lr=0.0005",0.9556,0.9621,41.61
