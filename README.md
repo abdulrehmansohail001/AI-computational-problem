@@ -21,6 +21,6 @@
 4. Open `Scenario2_Airline_Satisfaction.ipynb` > Run > Run All Cells (about 5-10 min on CPU).
 5. Results, plots and saved models appear in `scenario2/outputs/`.
 
-evidences are present for each scenario inside a seperate foler in each scenario 
+evidences are present for each scenario inside a seperate folder in each scenario 
 
 
